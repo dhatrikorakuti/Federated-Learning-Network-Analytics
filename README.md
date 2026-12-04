@@ -82,17 +82,17 @@ Each client trained its own local Random Forest model independently.
 The local predictions were aggregated to simulate a Federated Learning environment while keeping client data separate.
 
 -------------
- Project Structure
+Project Structure
 
-
+```
 Federated-Learning-Network-Analytics/
-│
-├── Federated_Learning_5G_Network_Analytics.ipynb
-├── 5G_Network_Resource_Allocation.csv
+├── Federated_Learning_5G_EDA.ipynb
+├── Quality of Service 5G.csv
 ├── README.md
 ├── requirements.txt
+├── model_results.txt
 ├── images/
-└── results/
+└── Results/
 ```
 
 ----------------
