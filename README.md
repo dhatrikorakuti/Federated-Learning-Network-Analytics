@@ -1,5 +1,6 @@
 [README.md.txt](https://github.com/user-attachments/files/29638161/README.md.txt)
 # Federated-Learning-Network-Analytics
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dhatrikorakuti/Federated-Learning-Network-Analytics/blob/main/Federated_Learning_5G_EDA.ipynb)
  Overview
 This project predicts 5G network resource allocation 
 using Machine Learning and demonstrates a Federated Learning simulation for privacy-preserving decentralized model training.
