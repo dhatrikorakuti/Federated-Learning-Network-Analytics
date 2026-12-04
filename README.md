@@ -113,4 +113,3 @@ Computer Science Engineering (Data Science)
 
 ---
 
-⭐ If you found this project useful, consider giving it a star.ource Allocation with a Federated Learning Simulation
