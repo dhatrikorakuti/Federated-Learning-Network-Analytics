@@ -1,6 +1,6 @@
-pandas
 numpy
-matplotlib
-seaborn
+pandas
 scikit-learn
-jupyter
+matplotlib
+flwr==1.47.0
+streamlit==1.68.0

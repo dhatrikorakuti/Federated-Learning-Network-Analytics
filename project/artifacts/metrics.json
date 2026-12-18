@@ -1,0 +1,43 @@
+{
+  "metrics": {
+    "Centralized": {
+      "MAE": 1.556598781966968,
+      "RMSE": 2.7719632794717124,
+      "R2": 0.912306727822151
+    },
+    "Federated": {
+      "MAE": 1.6778151418362206,
+      "RMSE": 2.8789375194632223,
+      "R2": 0.9054076948112388
+    }
+  },
+  "test_rows": 80,
+  "training_rows": 320,
+  "client_count": 3,
+  "client_rows": [
+    107,
+    107,
+    106
+  ],
+  "rounds": 15,
+  "local_epochs": 4,
+  "features": [
+    "Application_Type",
+    "Signal_Strength",
+    "Latency",
+    "Required_Bandwidth",
+    "Allocated_Bandwidth"
+  ],
+  "applications": [
+    "Background_Download",
+    "Emergency_Service",
+    "IoT_Temperature",
+    "Online_Gaming",
+    "Streaming",
+    "Video_Call",
+    "Video_Streaming",
+    "VoIP_Call",
+    "Voice_Call",
+    "Web_Browsing"
+  ]
+}
